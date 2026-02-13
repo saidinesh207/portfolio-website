@@ -1,0 +1,124 @@
+/* ===== BACKGROUND SAME AS WIX ===== */
+.resume-hero,
+.resume-wrapper {
+  background: #d9d3cb;
+}
+
+/* ===== HERO ===== */
+.resume-hero {
+  padding: 70px 0 40px;
+}
+
+.resume-hero-inner {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.resume-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.resume-title h1 {
+  font-size: 38px;
+  font-weight: 600;
+}
+
+/* ===== DOWNLOAD BUTTON ===== */
+.download-btn {
+  background: #1f4cff;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 22px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ===== CONTENT WRAPPER ===== */
+.resume-wrapper {
+  padding: 40px 0 80px;
+}
+
+/* ===== SECTION TITLES ===== */
+.section-title {
+  max-width: 850px;
+  margin: 50px auto 18px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ===== CARD ===== */
+.resume-card {
+  background: #ffffff;
+  max-width: 850px;
+  margin: auto;
+  padding: 35px;
+}
+
+/* ===== TWO COLUMN ===== */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+}
+
+.date {
+  color: #1f4cff;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.position {
+  font-weight: 600;
+}
+
+.company,
+.location {
+  color: #555;
+  font-size: 14px;
+}
+
+.right p {
+  line-height: 1.6;
+  color: #444;
+}
+
+/* ===== SKILLS ===== */
+.skills {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.skills ul,
+.languages ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skills li,
+.languages li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .resume-hero-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .two-col,
+  .skills {
+    grid-template-columns: 1fr;
+  }
+}
